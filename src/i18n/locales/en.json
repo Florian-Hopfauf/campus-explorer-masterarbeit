@@ -1,0 +1,358 @@
+{
+  "home": {
+    "siggiGreeting": "Hi, I'm Siggi! Ready to explore the campus?",
+    "siggiExpand": "Open Siggi's greeting",
+    "siggiCollapse": "Close Siggi's greeting",
+    "siggiCloseBubble": "Dismiss Siggi's message",
+    "siggiFigureProgress": "You've found {{done}} of {{total}} Siggi figures!",
+    "siggiTask": {
+      "findPlace": "Find: {{place}}",
+      "findPlaceGeneric": "Find the next place",
+      "photo": "Take a photo: {{place}}",
+      "photoGeneric": "Take a photo",
+      "quiz": "Quiz at: {{place}}",
+      "quizGeneric": "Answer a quiz question",
+      "catchSiggi": "Catch a Siggi!",
+      "done": "Done! +{{bonus}} points",
+      "showWay": "Navigate"
+    }
+  },
+  "map": {
+    "title": "Map",
+    "locationDeniedBanner": "Location is off, but the map still works. Allow location access in the system settings to see your position on campus. Your location is processed on this device and not stored. Only when you request a route is the starting point sent to the map service Mapbox.",
+    "myLocation": "Center on my location",
+    "mapLoading": "Loading map…",
+    "arToggle": "AR view",
+    "siggiNearby": "Siggi is nearby!",
+    "siggiNearbyAction": "Open game view",
+    "figureZoneDescription": "A Siggi is hiding somewhere nearby. Open the camera once you're in range.",
+    "filterButton": "Map filter and style options",
+    "filterPanel": {
+      "title": "Map options",
+      "styleToggleLabel": "Map style",
+      "styleStandard": "Standard",
+      "stylePlayful": "Playful",
+      "styleSatellite": "Satellite",
+      "close": "Close map options"
+    },
+    "category": {
+      "building": "Building",
+      "library": "Library",
+      "dining": "Dining",
+      "service": "Service",
+      "landmark": "Landmark",
+      "shopping": "Shopping",
+      "culture": "Culture",
+      "nature": "Nature"
+    },
+    "search": {
+      "placeholder": "Search or ask Siggi",
+      "inputLabel": "Search campus places",
+      "noResults": "Nothing found",
+      "sectionPlaces": "Places",
+      "sectionChallenges": "Challenges",
+      "askSiggi": "Ask Siggi: \"{{query}}\""
+    },
+    "poiDetail": {
+      "close": "Close details",
+      "route": "Route",
+      "openingHours": "Opening hours",
+      "serviceHint": "Personal assistance is available during opening hours only."
+    },
+    "route": {
+      "loading": "Calculating route…",
+      "error": "Route unavailable",
+      "locationRequired": "Location needed to calculate a route",
+      "cancel": "Cancel route"
+    },
+    "nav": {
+      "start": "Let's go!",
+      "exit": "Exit navigation",
+      "done": "Done",
+      "inDistance": "in {{distance}}",
+      "backToRoute": "Back to route",
+      "recalculating": "Recalculating…",
+      "simulateWalk": "Simulate walk",
+      "simulateSpeed": "Simulation speed",
+      "recenter": "Re-center on my position",
+      "arrived": "You've arrived!",
+      "stationDone": "Station complete!",
+      "nextStation": "Continue to next station",
+      "upNext": "Up next",
+      "nextTask": "Go to next task",
+      "later": "Later"
+    },
+    "rallye": {
+      "turnIndicator": "{{name}}'s turn",
+      "abort": "Abort rallye"
+    }
+  },
+  "ar": {
+    "backToMap": "Map",
+    "figureCaught": "{{name}} caught!",
+    "takePhoto": "Take photo",
+    "switchCamera": "Switch camera",
+    "selfieSiggi": "Siggi in your photo, drag to move, pinch to resize",
+    "keepPhoto": "Keep",
+    "discardPhoto": "Discard",
+    "photoSaved": "Saved!",
+    "photoError": "Photo failed — please try again.",
+    "catchHint": "Press and hold Siggi to catch them.",
+    "catchTurnHint": "Turn slowly: Siggi is hiding nearby.",
+    "holdToCatchHint": "Hold to catch the figure.",
+    "holdToCatchCue": "Press and hold!",
+    "openSettings": "Allow camera in settings",
+    "photoThumbLabel": "Photo from {{date}}"
+  },
+  "photos": {
+    "title": "My photos",
+    "empty": "No photos yet. Open the game view and tap the shutter.",
+    "delete": "Delete photo",
+    "close": "Close"
+  },
+  "emergency": {
+    "title": "Emergency",
+    "buttonLabel": "Emergency call",
+    "intro": "Emergency numbers work without an account and without sharing your location.",
+    "rescue": "Fire & rescue service",
+    "police": "Police",
+    "campusSecurity": "Gatehouse / campus security (University of Siegen)",
+    "campusSecurityPending": "Placeholder number: the real number will be added once verified.",
+    "call": "Call {{number}}",
+    "callFailed": "Calling is not available on this device. Please dial {{number}} manually."
+  },
+  "profile": {
+    "title": "Profile",
+    "guestName": "Guest",
+    "points_one": "{{count}} point",
+    "points_other": "{{count}} points",
+    "level": "Level {{level}}",
+    "levelUpTitle": "Level Up!",
+    "levelUpBody": "You leveled up to: {{title}}",
+    "levelUpUnlocked": "New unlocks:",
+    "levelUpContinue": "Continue",
+    "levelUpGoToWardrobe": "Try it on now",
+    "levelUpNewTag": "NEW",
+    "cosmeticUnlockTitle": "New for your Siggi!",
+    "cosmeticUnlockBody": "Unlocked: {{items}}",
+    "cosmeticUnlockClose": "Close notification",
+    "progressToNext": "{{current}}/{{next}} points to next level",
+    "maxLevelReached": "Max level reached ({{current}} points)",
+    "badgesHeading": "Badges",
+    "badgesViewAll": "View all",
+    "badgeGallery": {
+      "title": "All badges",
+      "close": "Close badge gallery"
+    },
+    "badgeEarned": "Earned",
+    "badgeLocked": "Not yet earned",
+    "badgeDetail": {
+      "progress": "{{done}}/{{total}} done",
+      "close": "Close badge details"
+    },
+    "figuresHeading": "Siggi Collection",
+    "figuresViewAll": "View all",
+    "levelList": {
+      "title": "Levels",
+      "close": "Close level list",
+      "pointsThreshold": "{{points}} pts"
+    },
+    "avatarPicker": {
+      "title": "Choose your avatar",
+      "presetsHeading": "Pick an icon",
+      "photoButton": "Choose from photos",
+      "close": "Close avatar picker",
+      "presets": {
+        "graduate": "Graduation cap",
+        "owl": "Owl",
+        "fox": "Fox",
+        "penguin": "Penguin",
+        "frog": "Frog",
+        "star": "Star",
+        "artist": "Artist palette",
+        "rocket": "Rocket"
+      }
+    },
+    "rallyesHeading": "Your rallyes",
+    "rallyeStart": "Start rallye",
+    "rallyeContinue": "Continue",
+    "rallyeProgress": "Station {{current}}/{{total}}",
+    "rallyeDescriptionExpand": "Show full description",
+    "rallyeDescriptionCollapse": "Shorten description",
+    "rallyeProgressEmpty": "No tour started yet",
+    "rallyeProgressLink": "Open in Tours",
+    "rallyeProgressA11y": "{{title}}, {{progress}}. Open in Tours",
+    "contactsRow": "Contacts",
+    "photosRow": "My photos",
+    "settingsRow": "Settings",
+    "settings": {
+      "title": "Settings",
+      "manageAccount": "Manage account",
+      "accountTitle": "Account",
+      "namePlaceholder": "Your name",
+      "save": "Save",
+      "imprint": "Imprint",
+      "imprintTitle": "Imprint",
+      "imprintContent": "[Placeholder: sample data, not yet a valid imprint]\n\nInformation according to § 5 TMG:\n\nCampus Explorer Project\nMax Mustermann\nMusterstraße 1\n12345 Musterstadt\n\nContact:\nPhone: +49 (0) 123 44 55 66\nEmail: info@muster-campus-explorer.de\n\nDisclaimer:\nThis is a student prototype. All data is fictional. No liability is assumed for the accuracy of the content.",
+      "languageLabel": "Language",
+      "german": "German",
+      "english": "English",
+      "close": "Close settings",
+      "demoTools": "Demo tools",
+      "unlockAllOutfits": "Unlock all outfits",
+      "resetProgress": "Reset progress",
+      "resetConfirmTitle": "Really reset progress?",
+      "resetConfirmBody": "Points, level, badge progress and rallye status are reset to their starting state. The outfit goes back to the default look. Language and photos are kept. This cannot be undone.",
+      "resetConfirmCancel": "Cancel",
+      "resetConfirmConfirm": "Reset",
+      "fieldLog": {
+        "title": "Field test log ({{entries}} entries, {{notes}} notes this session)",
+        "placeholder": "What is not working right now?",
+        "report": "Report problem",
+        "savedTitle": "Saved",
+        "savedBody": "The note is in the log with time and current state.",
+        "export": "Export log",
+        "exportedTitle": "Log saved",
+        "exportFailed": "Export failed",
+        "clear": "Clear log",
+        "clearTitle": "Clear log?",
+        "clearBody": "All stored field test entries will be removed.",
+        "exportCancelledTitle": "Not exported",
+        "exportCancelledBody": "No folder selected. Tip: Android does not allow the Download folder itself, create a subfolder in it (e.g. \"fieldlog\") and pick that."
+      }
+    },
+    "groupSetup": {
+      "title": "Start group rallye",
+      "soloButton": "Start solo",
+      "groupButton": "Start as group",
+      "addMember": "Add member",
+      "memberNamePlaceholder": "Enter name",
+      "cancel": "Cancel",
+      "minMembersAlert": "Add at least one more member.",
+      "divider": "OR",
+      "youLabel": "You",
+      "removeMember": "Remove {{name}}"
+    },
+    "rallyeGroup": {
+      "turnLabel": "Turn",
+      "currentTurnA11y": "{{name}}, current turn",
+      "possibleChip": "Group option"
+    },
+    "switchRallye": {
+      "title": "Switch rallye?",
+      "body": "Starting this rallye will abandon your current one. Continue?",
+      "cancel": "Cancel",
+      "confirm": "Switch"
+    }
+  },
+  "tours": {
+    "title": "Tours",
+    "rallyesHeading": "Rallyes",
+    "challengesHeading": "Free challenges",
+    "challengesSubheading": "Single challenges — no tour needed"
+  },
+  "rallyes": {
+    "path": {
+      "nodeA11y": "{{title}}, {{state}}",
+      "stateDone": "done",
+      "stateNext": "next station",
+      "stateLocked": "locked"
+    }
+  },
+  "challenges": {
+    "title": "Challenges",
+    "accept": "Accept",
+    "decline": "Decline",
+    "acceptAnyway": "Accept anyway",
+    "typeFindPlace": "Find a place",
+    "typeKnowledge": "Knowledge",
+    "typePhoto": "Photo challenge",
+    "typeCollect": "Collection challenge",
+    "collectHint": "Explore campus and watch for Siggi figures in the game view.",
+    "collectProgress": "{{done}} of {{total}} figures collected",
+    "activeHint": "Active — go check in at the location on the map.",
+    "goThere": "Go there",
+    "activeHintPhoto": "Active: open the camera at this place and save a photo with Siggi.",
+    "lockedByRallye": "Unlocks once your rallye reaches this step.",
+    "activeHintKnowledge": "Active — answer the question below to complete this challenge.",
+    "completed": "Completed",
+    "declined": "Declined",
+    "checkIn": "Check in",
+    "photoAction": "Take a photo with Siggi",
+    "catchAction": "Catch Siggi",
+    "checkInTooFar": "Too far away",
+    "quizSubmit": "Submit answer",
+    "quizCorrect": "Correct! Points awarded.",
+    "quizWrong": "That's not right — try again!",
+    "quizSelectOption": "Select an answer",
+    "timerToggleLabel": "⏱ Timed ({{minutes}} min, +{{bonus}} pts)",
+    "timerRemaining": "⏱ {{time}} remaining",
+    "timerExpired": "Time's up — bonus forfeited, you can still check in."
+  },
+  "contacts": {
+    "title": "Contacts",
+    "intro": "Find out who's responsible on campus and how to reach them. Service hours vary — the app doesn't offer round-the-clock support.",
+    "hours": "Hours: {{hours}}",
+    "hoursPending": "Hours not yet confirmed.",
+    "contactPending": "Contact details pending verification.",
+    "call": "Call {{number}}",
+    "callFailed": "Calling is not available on this device. Please dial {{number}} manually.",
+    "email": "Send email",
+    "website": "Open website",
+    "websiteFailed": "The browser is not available on this device. Please open {{url}} manually.",
+    "emailFailed": "Email is not available on this device. Please write to {{email}} manually.",
+    "notFound": "Service not found.",
+    "addressLabel": "Address",
+    "hoursLabel": "Opening hours",
+    "detailsLabel": "Details",
+    "showOnMap": "Show on map",
+    "openDetails": "{{name}}: open details"
+  },
+  "chatbot": {
+    "title": "Ask Siggi",
+    "intro": "Ask Siggi about campus services, opening hours or how the app works.",
+    "inputPlaceholder": "Type your question…",
+    "send": "Send",
+    "thinking": "Siggi is thinking…",
+    "fallbackError": "Siggi is currently unavailable. Your question is back in the input field, so you can send it again. Or check Contacts to see who can help.",
+    "fallbackLink": "Open Contacts",
+    "askSiggiButton": "Ask Siggi"
+  },
+  "rewards": {
+    "badgeUnlocked": "Badge unlocked!",
+    "rallyeComplete": "Rallye complete!",
+    "continue": "Continue"
+  },
+  "siggi": {
+    "wardrobe": {
+      "title": "Customize Siggi",
+      "open": "Customize Siggi",
+      "slotHat": "Hat",
+      "slotGlasses": "Glasses",
+      "slotHorns": "Horns",
+      "slotHair": "Hair",
+      "slotShoulders": "Shoulders",
+      "slotShirt": "Shirt",
+      "none": "None",
+      "lockedFigures": "{{done}}/{{total}} figures",
+      "lockedPoints": "{{done}}/{{total}} points",
+      "lockedLevel": "Reach level {{total}}",
+      "lockedRallye": "Finish a rallye",
+      "lockedRallyeNamed": "Finish the rallye “{{title}}”"
+    },
+    "collection": {
+      "title": "Siggi Collection",
+      "close": "Close Siggi collection",
+      "progress": "{{done}} of {{total}} caught",
+      "caught": "Caught",
+      "missing": "Not found yet",
+      "unknownName": "???",
+      "back": "Back to collection",
+      "openHint": "Tap for a larger view",
+      "empty": "Find hidden Siggi figures around campus in AR to fill this collection."
+    }
+  },
+  "game": {
+    "closeDialog": "Close dialog"
+  }
+}
